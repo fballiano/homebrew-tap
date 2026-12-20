@@ -2,9 +2,9 @@
 cask "drivecraft" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.27.0"
-  sha256 arm:   "8fd7bb89d65ac37112a9d01f09bd9724e28a0ff17fccc34374fa7aad4b52fcf1",
-         intel: "f42924e32262f6f174467a154ca6db66e05da1e51831bada23bf0e32ff674ce6"
+  version "0.27.1"
+  sha256 arm:   "88e3d004519cd1c736ab8c7781582642b26375cbc8b9975663f099d38c6062d1",
+         intel: "b2c56f982a5763054cb41dcef1ffda3181b6e593951896b437da922a1d438e8a"
 
   url "https://github.com/fballiano/drivecraft/releases/download/v#{version}/DriveCraft-#{version}-macos-#{arch}.zip"
   name "DriveCraft"
