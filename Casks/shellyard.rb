@@ -1,7 +1,7 @@
 # The release workflow of fballiano/shellyard rewrites `version` and `sha256`.
 cask "shellyard" do
-  version "2.3.0"
-  sha256 "edcbb6a3fea7ef7b327f6e3504e38bae9cffd61b2fe137e26220d166aa3e9dd6"
+  version "2.4.0"
+  sha256 "999e448c44b46a0afd352b6728222cc5e7d5125ac86f05942a54922a15cdfa75"
 
   url "https://github.com/fballiano/shellyard/releases/download/v#{version}/Shellyard-#{version}.zip"
   name "Shellyard"
